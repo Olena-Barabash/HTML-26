@@ -1,0 +1,30 @@
+*, ::before, ::after {
+    box-sizing: border-box;
+}
+
+body {
+    padding: 5% 3%;
+    /* height: ; */
+}
+
+.hide {
+    display: none; 
+}
+
+.drop-targets {
+    display: flex;
+    justify-content: space-between;
+}
+
+.box {
+    width: 25%;
+    height: clamp(200px, 95rem, 75vh);
+    border: 1px dotted green;
+}
+
+.item {
+    background-color: lightgreen;
+    width: 60%;
+    margin: 10% auto;
+    aspect-ratio: 1 / 1;
+}
