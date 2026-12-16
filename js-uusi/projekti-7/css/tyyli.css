@@ -1,0 +1,42 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: clamp(2rem, 2vw, 10rem);
+}
+
+h1 {
+    font-size: clamp(4rem, 4vw, 20rem);
+}
+
+#kortit {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fill,
+        minmax(clamp(3rem, 30vw, 75rem), 1fr)
+    );
+    gap: clamp(1rem, 2vw, 10rem);
+    justify-content: start;
+}
+
+.kortti {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    align-items: center;
+    min-width: 0;
+    font-size: clamp(2rem, 1.8vw, 10rem);
+}
+
+img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+figcaption {
+    margin-top: 0.8rem;
+}
+

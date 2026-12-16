@@ -1,11 +1,11 @@
-import { naytaLaatausindikaatori, naytaVirhe, naytaElaimet } from "ui.js";
+import { naytaLaatausindikaatori, naytaVirhe, naytaElaimet } from "./ui.js";
 
 async function haeElaimet() {
     naytaVirhe("");
     naytaLaatausindikaatori(true);
 
     try {
-        const response = await fetch("../data/elaimet.json");
+        const response = await fetch("../projekti-7/data/elaimet.json");
         
         if (!response.ok) {
             throw new Error(`HTTPS virhe: ${response.status}`);

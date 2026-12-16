@@ -1,16 +1,54 @@
 {
     "eläimet": [
         {
-            "nimi": "",
+            "nimi": "Kissa",
             "kuva": {
-                "src": "",
-                "alt": ""
+                "src": "./kuvat/kissa.webp",
+                "alt": "Suloinen oranssi raidallinen kissanpentu violetilla taustalla."
             },
             "ääni": {
-                "src": "",
-                "alt": ""
+                "src": "./aanet/kissa-meow.wav"
             }
         },
-
+        {
+            "nimi": "Koira",
+            "kuva": {
+                "src": "./kuvat/koira.webp",
+                "alt": "Suloinen ruskea koiranpentu, jolla on luppakorvat, vaaleanvihreällä taustalla."
+            },
+            "ääni": {
+                "src": "./aanet/koira-hau.wav"
+            }
+        },
+        {
+            "nimi": "Lehmä",
+            "kuva": {
+                "src": "./kuvat/lehma.webp",
+                "alt": "Mustavalkoinen lehmä, jolla on vaaleanpunainen turpa, keltaisella taustalla."
+            },
+            "ääni": {
+                "src": "./aanet/lehma-moo.wav"
+            }
+        },
+        {
+            "nimi": "Possu",
+            "kuva": {
+                "src": "./kuvat/possu.webp",
+                "alt": "Suloinen vaaleanpunainen possu, jolla on kihara häntä, persikanvärisellä taustalla."
+            },
+            "ääni": {
+                "src": "./aanet/possu-oink.mp3"
+            }
+        },
+        {
+            "nimi": "Sammakko",
+            "kuva": {
+                "src": "./kuvat/sammakko.webp",
+                "alt": "Vihreä sammakko, jolla on suuret silmät, vaaleansinisellä taustalla."
+            },
+            "ääni": {
+                "src": "./aanet/sammakko-kvaak.mp3"
+            }
+        }
     ]
 }

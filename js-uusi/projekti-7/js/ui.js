@@ -43,16 +43,20 @@ function luoElain(elain) {
     const img = document.createElement("img");
     img.src = elain.kuva.src;
     img.alt = elain.kuva.alt;
+    img.width = "100";
+    img.height = "100";
 
     const figcaption = document.createElement("figcaption");
     figcaption.textContent = elain.nimi;
 
     const audio = document.createElement("audio");
-    audio.src = elain.src;
+    audio.src = elain["ääni"].src;
 
     figure.append(img, figcaption, audio);
 
     figure.addEventListener("click", () => audio.play());
+
+    return figure;
 }
 
 function naytaElaimet(elaimet) {
@@ -64,6 +68,7 @@ function naytaElaimet(elaimet) {
         return;
     }
 
+    console.log(elaimet)
     elaimet.forEach(elain => kortit.append(luoElain(elain)));
 }
 
